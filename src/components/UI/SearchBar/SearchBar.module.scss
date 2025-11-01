@@ -1,0 +1,61 @@
+.searchBar {
+  margin-top: 1rem;
+
+  label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 5px;
+    text-align: left;
+  }
+
+  .inputWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #000;
+    width: 100%;
+    max-width: 320px;
+
+    input {
+      background: transparent;
+      padding: 6px 8px;
+      border: none;
+      outline: none;
+      font-size: 0.9rem;
+      color: #000000;
+    }
+
+    .searchButton {
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      padding: 6px 12px;
+      cursor: pointer;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease;
+
+      .icon {
+        position: relative;
+        width: 14px;
+        height: 14px;
+        border: 2px solid #000;
+        border-radius: 50%;
+
+        &::after {
+          content: '';
+          position: absolute;
+          right: -5px;
+          bottom: -3px;
+          width: 6px;
+          height: 2px;
+          background: #000;
+          transform: rotate(45deg);
+          border-radius: 2px;
+        }
+      }
+    }
+  }
+}

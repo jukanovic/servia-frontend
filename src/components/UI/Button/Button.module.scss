@@ -1,0 +1,45 @@
+.button {
+  border: 1px solid #000000;
+  background: transparent;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #000000;
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease;
+
+  &:hover {
+    background: #f0f0f0;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.active {
+  background: #000;
+  color: #fff;
+}
+
+.title {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  color: #111;
+}
+
+.result {
+  padding: 16px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+@media (max-width: 480px) {
+  .button {
+    width: 100%;
+  }
+}
